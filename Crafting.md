@@ -1,3 +1,3 @@
 # Crafting
 
-Alle Craftingrezepte müssen einfach in einen Dropper gelegt werden und danach den Dropper rechtsklicken.
+Alle Craftingrezepte können einfach im normalen Crafting table gecraftet werden.
